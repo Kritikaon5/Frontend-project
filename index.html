@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Finder</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="top-section">
+    <nav>
+      <h2>Hotel Finder</h2>
+      <span>Find your stay easily</span>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <p class="small-title">Best hotels in India</p>
+        <h1>Search hotels by city, price and rating</h1>
+        <p class="hero-text">
+          A simple hotel listing project using live API integration.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters">
+      <input type="text" id="searchInput" placeholder="Search hotel or city..." />
+
+      <select id="citySelect">
+        <option value="">All Cities</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Goa">Goa</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Jaipur">Jaipur</option>
+        <option value="Noida">Noida</option>
+        <option value="Bengaluru">Bengaluru</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Pune">Pune</option>
+      </select>
+
+      <input type="number" id="minPrice" placeholder="Min Price" />
+      <input type="number" id="maxPrice" placeholder="Max Price" />
+
+      <select id="sortSelect">
+        <option value="">Sort By</option>
+        <option value="price">Price Low to High</option>
+        <option value="-price">Price High to Low</option>
+        <option value="-rating">Rating High to Low</option>
+      </select>
+
+      <button id="searchBtn">Search</button>
+      <button id="resetBtn">Reset</button>
+    </section>
+
+    <section class="result-head">
+      <h2>Available Hotels</h2>
+      <p id="countText">Loading hotels...</p>
+    </section>
+
+    <section id="hotelList" class="hotel-list"></section>
+  </main>
+
+  <footer>
+    <p>Hotel Finder Project | Frontend Assignment</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
